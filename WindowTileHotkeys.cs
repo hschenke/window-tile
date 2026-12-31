@@ -378,8 +378,8 @@ namespace WindowTileTool
     /// </summary>
     internal static class UpdateManager
     {
-        public const string CurrentVersion = "0.1.2";
-        public const string GitHubRepo = "hschenke/window-tile";
+        public const string CurrentVersion = "0.1.3";
+        public const string GitHubRepo = "holli-tools/window-tile";
         private const string ReleasesApiUrl = "https://api.github.com/repos/" + GitHubRepo + "/releases/latest";
 
         public class UpdateInfo

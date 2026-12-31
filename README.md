@@ -38,7 +38,7 @@ Optimized for multi-monitor setups and **ultrawide screens** (e.g. 3440 × 1440)
 ## 🚀 Getting Started
 
 ### Option 1: Download Pre-built Binary
-1. Download **`WindowTileHotkeys.exe`** from the [**Releases**](https://github.com/hschenke/window-tile/releases) page.
+1. Download **`WindowTileHotkeys.exe`** from the [**Releases**](https://github.com/holli-tools/window-tile/releases) page.
 2. Double-click `WindowTileHotkeys.exe` to run.
 3. Press `Win + Alt + Ctrl + 2`, `3`, or `4` anytime!
 
@@ -46,7 +46,7 @@ Optimized for multi-monitor setups and **ultrawide screens** (e.g. 3440 × 1440)
 No IDE or external SDK download needed! Windows 10/11 already includes the .NET C# compiler:
 1. Clone this repository:
    ```bash
-   git clone https://github.com/hschenke/window-tile.git
+   git clone https://github.com/holli-tools/window-tile.git
    ```
 2. Run `build.bat` (or compile via command line):
    ```cmd
